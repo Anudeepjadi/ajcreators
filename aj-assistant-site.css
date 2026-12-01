@@ -1,0 +1,28 @@
+.aj-site-guide{--aj-guide-bg:#0b0e17;--aj-guide-card:#121827;--aj-guide-raised:#192133;--aj-guide-line:#ffffff1c;--aj-guide-text:#f2f4f8;--aj-guide-muted:#a7afbf;--aj-guide-accent:#d5b16b;position:fixed;z-index:120;right:24px;bottom:92px;color:var(--aj-guide-text);font-family:Manrope,system-ui,sans-serif}
+.aj-guide-launch{width:58px;height:58px;border:1px solid #d5b16b78;border-radius:16px;background:#11151d;color:#f1d393;font:700 15px "Space Grotesk",system-ui,sans-serif;letter-spacing:.04em;box-shadow:0 8px 28px #0008;transition:background .16s ease,border-color .16s ease,transform .16s ease}
+.aj-guide-launch:hover{background:#1a1b1d;border-color:var(--aj-guide-accent);transform:translateY(-2px)}
+.aj-guide-panel{position:absolute;right:0;bottom:72px;display:flex;flex-direction:column;width:min(390px,calc(100vw - 32px));height:min(590px,calc(100svh - 190px));overflow:hidden;border:1px solid var(--aj-guide-line);border-radius:18px;background:var(--aj-guide-bg);box-shadow:0 22px 70px #000b}
+.aj-guide-panel[hidden]{display:none}
+.aj-guide-header{display:flex;align-items:center;gap:12px;padding:15px 16px;border-bottom:1px solid var(--aj-guide-line);background:#101522}
+.aj-guide-mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #d5b16b66;border-radius:11px;background:#1b1914;color:#f1d393;font:700 11px "Space Grotesk",sans-serif}
+.aj-guide-title{flex:1;min-width:0}
+.aj-guide-title strong{display:block;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.aj-guide-title small{display:block;margin-top:3px;color:var(--aj-guide-muted);font-size:10px}
+.aj-guide-close{width:34px;height:34px;border:1px solid var(--aj-guide-line);border-radius:8px;background:var(--aj-guide-raised);color:var(--aj-guide-muted);font-size:18px}
+.aj-guide-thread{flex:1;overflow:auto;padding:14px;scroll-behavior:smooth}
+.aj-guide-message{max-width:94%;margin-bottom:12px;padding:11px 12px;border:1px solid var(--aj-guide-line);border-radius:12px;background:var(--aj-guide-card);color:var(--aj-guide-text);font-size:12px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.aj-guide-message.user{margin-left:auto;border-color:#d5b16b54;background:#211e18}
+.aj-guide-message .aj-guide-source{display:block;margin-bottom:4px;color:var(--aj-guide-accent);font:500 9px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+.aj-guide-listen{margin-top:6px;padding:2px 0;border:0;background:none;color:var(--aj-guide-accent);font:500 10px Manrope,system-ui,sans-serif}
+.aj-guide-shortcuts{display:flex;gap:6px;overflow:auto;padding:9px 12px;border-top:1px solid var(--aj-guide-line)}
+.aj-guide-shortcuts button{flex:0 0 auto;padding:7px 9px;border:1px solid var(--aj-guide-line);border-radius:7px;background:var(--aj-guide-card);color:var(--aj-guide-muted);font:500 10px Manrope,system-ui,sans-serif}
+.aj-guide-shortcuts button:hover{border-color:#d5b16b70;color:var(--aj-guide-text)}
+.aj-guide-composer{display:flex;align-items:flex-end;gap:7px;padding:10px 12px;border-top:1px solid var(--aj-guide-line);background:#0e121b}
+.aj-guide-input{flex:1;min-width:0;max-height:100px;min-height:40px;resize:none;padding:10px;border:1px solid var(--aj-guide-line);border-radius:9px;outline:0;background:var(--aj-guide-card);color:var(--aj-guide-text);font:12px/1.45 Manrope,system-ui,sans-serif}
+.aj-guide-input:focus{border-color:#d5b16b8a}
+.aj-guide-action{min-width:40px;height:40px;padding:0 10px;border:1px solid var(--aj-guide-line);border-radius:9px;background:var(--aj-guide-raised);color:var(--aj-guide-text);font:600 10px Manrope,system-ui,sans-serif}
+.aj-guide-action.primary{border-color:var(--aj-guide-accent);background:var(--aj-guide-accent);color:#15120b}
+.aj-guide-action[aria-pressed="true"]{border-color:var(--aj-guide-accent);color:var(--aj-guide-accent)}
+.aj-guide-note{padding:0 13px 10px;color:#8892a4;font-size:9px;line-height:1.5}
+@media(max-width:600px){.aj-site-guide{right:14px;bottom:82px}.aj-guide-panel{bottom:68px;width:calc(100vw - 28px);height:min(620px,calc(100svh - 190px));border-radius:16px}.aj-guide-launch{width:54px;height:54px;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.aj-guide-thread{scroll-behavior:auto}.aj-guide-launch{transition:none}}
